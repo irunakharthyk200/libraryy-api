@@ -21,7 +21,7 @@ class TestBooks:
         assert response.status_code == 201
         assert data["status"] == "available"
 
-def test_new_book(self, client):
+def test_new_book(client):
 
     response = client.post("/api/books", json={
         "title": "New Book",
